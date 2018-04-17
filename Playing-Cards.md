@@ -1,7 +1,7 @@
-### # Introduction
+### Introduction
 Write a small framework that is able to compare poker hands and pick a winner
 
-### # Solution Structure
+### Solution Structure
 This section describes the solution and project structure
 
 ## Cards.Core:
