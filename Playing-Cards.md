@@ -1,25 +1,26 @@
-# Introduction
+### # Introduction
 Write a small framework that is able to compare poker hands and pick a winner
 
-# Solution Structure
+### # Solution Structure
 This section describes the solution and project structure
 
-* Cards.Core: Holds the domain model. Below are the main classes in this assembly
+## Cards.Core:
+Holds the domain model. Below are the main classes in this assembly
 1. Deck
 Represents a deck of cards. When initially created, the deck is a sorted order. Calling the Shuffle() method randomly shuffles the cards in the deck. A shuffling strategy can be injected into a deck.
-### Behavior:
+Behavior:
 - A deck can be sorted
 - A number of cards can be picked from the top of the deck
 - A particular card can be searched in the deck and returned if found
 
 2. Game
 Represents a Poker game being played among a number of players. 
-### Behavior:
+Behavior:
 - A game can have winner when there is one
 
 3. Player
 Represents a player engaging in a game of poker. The player holds a card collection (exposed through the CurrentCards property. 
-###Behavior:
+Behavior:
 - A player might be holding a hand (or not)
 - A player can be dealt a card collection (assigned a number of cards from the deck)
 - A player can reset its cards
