@@ -4,7 +4,7 @@ Write a small framework that is able to compare poker hands and pick a winner
 ### Solution Structure
 This section describes the solution and project structure
 
-## Cards.Core:
+Cards.Core:
 Holds the domain model. Below are the main classes in this assembly
 1. Deck
 Represents a deck of cards. When initially created, the deck is a sorted order. Calling the Shuffle() method randomly shuffles the cards in the deck. A shuffling strategy can be injected into a deck.
